@@ -1,0 +1,1 @@
+import{u as t}from"./useLabourLabInvestigationsPrefill-3HgwLYki.js";import{f as n}from"../index-MNYMherb.js";const e=()=>{const{labInvestigationsFormSection:o}=t();return{labourLabInvestigationsFormSection:n(()=>o.value)}};export{e as u};
