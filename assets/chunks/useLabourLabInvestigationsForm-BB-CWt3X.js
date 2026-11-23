@@ -1,0 +1,1 @@
+import{u as t}from"./useLabourLabInvestigationsPrefill-CpH-yOFt.js";import{f as n}from"../index-CWLy947t.js";const e=()=>{const{labInvestigationsFormSection:o}=t();return{labourLabInvestigationsFormSection:n(()=>o.value)}};export{e as u};
