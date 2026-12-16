@@ -1,1 +1,0 @@
-import{R as o}from"./Registration-DwwUKzjH.js";import{O as e,o as r,i as t}from"../index-DIDabk-u.js";const _=e({__name:"personalInformationModal",setup(a){return(n,s)=>(r(),t(o,{editMode:!0}))}});export{_};
