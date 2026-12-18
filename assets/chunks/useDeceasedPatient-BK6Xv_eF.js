@@ -1,0 +1,1 @@
+import{N as s,u as o,K as e}from"../index-KyVovqfw.js";import{g as i}from"./dead_patient-C4rvzoI4.js";function D(){const{patient:a}=s(o()),t=e(()=>i(a.value));return{isDeceased:e(()=>t.value.isDeceased),dateOfDeath:e(()=>t.value.dateOfDeath)}}export{D as u};
